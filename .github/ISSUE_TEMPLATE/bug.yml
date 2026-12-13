@@ -1,0 +1,25 @@
+name: Bug report / Relatar erro
+description: Something does not work / Algo não funciona
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: Steps to reproduce and what you expected. English or Portuguese. / Passos e o que você esperava.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: System / Sistema
+      description: Distribution, desktop, X11 or Wayland, graphics card. / Distribuição, ambiente, X11 ou Wayland, placa de vídeo.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: File format / Formato do arquivo
+      description: For example MP4 1080p, MP3. Do not attach private files. / Não anexe arquivos pessoais.
+  - type: textarea
+    attributes:
+      label: Terminal output / Saída do terminal
+      description: Run `rebobina` from a terminal. Remove personal paths. / Apague caminhos pessoais.
+      render: text

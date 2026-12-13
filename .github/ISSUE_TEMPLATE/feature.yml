@@ -1,0 +1,13 @@
+name: Feature request / Sugerir melhoria
+description: An idea for Rebobina / Uma ideia para o Rebobina
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What would you like to do? / O que você gostaria de fazer?
+      description: English or Portuguese.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Suggested behaviour / Como poderia funcionar
